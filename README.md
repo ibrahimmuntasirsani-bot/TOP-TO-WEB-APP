@@ -12,8 +12,8 @@ This project is designed for beginners and portfolio showcase to demonstrate cor
 -  Mark tasks as completed
 -  Delete tasks easily
 -  Lightweight single-page design
-- 🎯 Smooth and responsive UI
-- 💻 Works on all devices
+-  Smooth and responsive UI
+-  Works on all devices
 
 ---
 
